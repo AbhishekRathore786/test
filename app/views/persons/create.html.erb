@@ -1,0 +1,26 @@
+<h1>Peron#create</h1>
+<p>Find me in app/views/peron/create.html.erb</p>
+<h1>Peron#new</h1>
+<p>Find me in app/views/peron/new.html.erb</p>
+<h1>Create New Person</h1>
+
+<%= form_with model: @person, url: persons_path, local: true do |form| %>
+  <div>
+    <%= form.label :name %><br>
+    <%= form.text_field :name %>
+  </div>
+
+  <div>
+    <%= form.label :phone %><br>
+    <%= form.number_field :phone %>
+  </div>
+
+  <div>
+    <%= form.label :address %><br>
+    <%= form.text_field :address %>
+  </div>
+
+  <br>
+  <%= form.submit "Create Person" %>
+
+<% end %>

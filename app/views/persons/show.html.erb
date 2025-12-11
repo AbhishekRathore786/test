@@ -1,0 +1,10 @@
+<h1>Peron#show</h1>
+<p>Find me in app/views/peron/show.html.erb</p>
+<h1>Person Details</h1>
+
+<p><strong>Name:</strong> <%= @person.name %></p>
+<p><strong>Phone:</strong> <%= @person.phone %></p>
+<p><strong>Address:</strong> <%= @person.address %></p>
+
+<%= link_to "Back to List", persons_path %> |
+<%= link_to "Edit", edit_person_path(@person) %>
