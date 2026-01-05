@@ -72,6 +72,6 @@ end
 group :development, :test do
   gem 'rswag'
 end
-gem 'bcrypt', '~> 3.1.18'   # password hashing
+gem 'bcrypt', '~> 3.1.21'   # password hashing
 gem 'jwt', '~> 2.6' 
 gem 'httparty'
